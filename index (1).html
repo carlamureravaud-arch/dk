@@ -1,0 +1,107 @@
+
+    <!DOCTYPE html>
+    <html lang="fr">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Joyeux Anniversaire !</title>
+        <style>
+            body {
+                font-family: 'Comic Sans MS', cursive, sans-serif;
+                /* Appliquer le fond dégradé à tout le corps */
+                background: linear-gradient(45deg, #ffcce6, #e6ffcc, #ccffe6, #cce6ff);
+                background-size: 400% 400%;
+                animation: gradientBG 15s ease infinite;
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                min-height: 100vh;
+                margin: 0;
+                padding: 20px;
+                box-sizing: border-box;
+            }
+            @keyframes gradientBG {
+                0% { background-position: 0% 50%; }
+                50% { background-position: 100% 50%; }
+                100% { background-position: 0% 50%; }
+            }
+            .card-container {
+                background-color: #fff;
+                border-radius: 15px;
+                box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+                padding: 40px;
+                max-width: 600px;
+                text-align: center;
+                position: relative;
+                overflow: hidden;
+                z-index: 1; /* Assurer que la carte est au-dessus du fond */
+            }
+            h1 {
+                color: #ff66b2; /* Rose vif */
+                font-size: 3em;
+                margin-bottom: 20px;
+                text-shadow: 2px 2px #f0f0f0;
+            }
+            p {
+                color: #333;
+                font-size: 1.2em;
+                line-height: 1.6;
+                margin-bottom: 20px;
+            }
+            .image-container {
+                margin: 30px 0;
+            }
+            .image-container img {
+                max-width: 100%;
+                height: auto;
+                border-radius: 10px;
+                box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            }
+            .signature {
+                font-style: italic;
+                color: #666;
+                margin-top: 30px;
+                font-size: 1.1em;
+            }
+            .confetti {
+                position: absolute;
+                width: 10px;
+                height: 10px;
+                background-color: #ffd700; /* Or */
+                animation: fall 5s infinite;
+                opacity: 0;
+                z-index: 2; /* S'assurer que les confettis sont au-dessus de la carte */
+            }
+            .confetti:nth-child(2n) { background-color: #ff69b4; /* Rose */ }
+            .confetti:nth-child(3n) { background-color: #add8e6; /* Bleu clair */ }
+            .confetti:nth-child(4n) { background-color: #98fb98; /* Vert pâle */ }
+
+            @keyframes fall {
+                0% { transform: translateY(-100px) rotate(0deg); opacity: 1; }
+                100% { transform: translateY(100vh) rotate(720deg); opacity: 0; }
+            }
+        </style>
+    </head>
+    <body>
+        <div class="card-container">
+            <div class="confetti" style="left: 10%; animation-delay: 0s;"></div>
+            <div class="confetti" style="left: 20%; animation-delay: 1s;"></div>
+            <div class="confetti" style="left: 30%; animation-delay: 0.5s;"></div>
+            <div class="confetti" style="left: 40%; animation-delay: 2s;"></div>
+            <div class="confetti" style="left: 50%; animation-delay: 1.5s;"></div>
+            <div class="confetti" style="left: 60%; animation-delay: 2.5s;"></div>
+            <div class="confetti" style="left: 70%; animation-delay: 0.8s;"></div>
+            <div class="confetti" style="left: 80%; animation-delay: 1.2s;"></div>
+            <div class="confetti" style="left: 90%; animation-delay: 0.3s;"></div>
+
+            <h1>Joyeux Anniversaire !</h1>
+            <p>Bonjour MAX,</p>
+            <p>JOYEUX ANNIVERSAIRE !!! \/ᐠ｡ꞈ｡ᐟ\/ᐠ｡ꞈ｡ᐟ\/ᐠ｡ꞈ｡ᐟ\/ᐠ｡ꞈ｡ᐟ</p>
+            <div class="image-container">
+                <img src="https://i.pinimg.com/736x/55/3a/ac/553aac86de212434a479989580f825e0.jpg" alt="Gâteau d'anniversaire">
+            </div>
+            <p class="signature">meow ,<br>karla.</p>
+        </div>
+    </body>
+    </html>
+    
